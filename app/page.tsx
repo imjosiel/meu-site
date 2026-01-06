@@ -133,7 +133,7 @@ export default function Home() {
         <div className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <button onClick={() => scrollToSection('#inicio')} className="text-2xl font-bold bg-gradient-to-r from-magenta-500 to-purple-500 bg-clip-text text-transparent hover:scale-105 transition-transform">
-              JC.DEV
+              HIDRA SISTEMAS
             </button>
             <nav className="hidden md:flex items-center space-x-8">
               {['Início', 'Sobre', 'Projetos', 'Habilidades', 'Contato'].map((item) => (
@@ -370,7 +370,7 @@ export default function Home() {
       <footer className="bg-black border-t border-gray-800 py-12">
         <div className="container mx-auto px-6">
           <div className="text-center">
-            <h3 className="text-2xl font-bold bg-gradient-to-r from-magenta-500 to-purple-500 bg-clip-text text-transparent mb-3">JC.DEV</h3>
+            <h3 className="text-2xl font-bold bg-gradient-to-r from-magenta-500 to-purple-500 bg-clip-text text-transparent mb-3">HIDRA SISTEMAS</h3>
             <p className="text-gray-400 text-sm mb-4">© 2024 {personalInfo.name}. Todos os direitos reservados.</p>
             <p className="text-gray-400 text-sm flex items-center justify-center gap-2">Feito com <Heart className="text-magenta-500" size={16} fill="currentColor" /> e muito café</p>
           </div>
