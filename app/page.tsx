@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { Github, Linkedin, Mail, MessageCircle, Send, Download, Code, Shield, Rocket, Award, ExternalLink, Maximize2, Minimize2, Heart, Menu, X } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa6'
 
 const personalInfo = {
   name: "Josiel Cardoso Mércio da Silva",
@@ -378,9 +379,10 @@ export default function Home() {
       </footer>
 
       {/* WhatsApp Button */}
-      <button onClick={() => window.open(`https://wa.me/${personalInfo.phone.replace(/\D/g, '')}?text=${encodeURIComponent('Olá! Vi seu portfólio e gostaria de conversar.')}`, '_blank')} className="fixed bottom-6 left-6 z-50 bg-green-500 hover:bg-green-600 text-white shadow-lg px-6 py-3 rounded-full flex items-center gap-2">
-        <MessageCircle size={24} />
-        <span className="font-semibold">WhatsApp</span>
+      <button onClick={() => window.open(`https://wa.me/${personalInfo.phone.replace(/\D/g, '')}?text=${encodeURIComponent('Olá! Vi seu portfólio e gostaria de conversar.')}`, '_blank')} className="fixed bottom-6 left-4 z-50 bg-green-500 hover:bg-green-600 text-white shadow-lg px-3 py-3 rounded-full flex items-center gap-2">
+        {/*<MessageCircle size={24} />*/}
+        <FaWhatsapp size={24}/>
+        {/*<span className="font-semibold">WhatsApp</span>*/}
       </button>
 
       {/* Chatbot */}
